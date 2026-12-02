@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8ddec">
+  <title>Carol & Taylor — Melhores amigas em todas as eras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true">✦　♡　✧　✦　♡　✧</div>
+  <main class="page">
+    <header class="topline"><span>EDIÇÃO ESPECIAL</span><span>DESDE A PRIMEIRA ERA ♡</span></header>
+
+    <section class="hero" id="inicio">
+      <div class="eyebrow">UM PRESENTE PARA UMA SWIFTIE</div>
+      <h1>Carol <span>&</span> Taylor</h1>
+      <p class="subtitle">Melhores amigas em todas as eras</p>
+      <div class="hero-art" aria-hidden="true">
+        <span class="star star-one">✧</span><span class="heart">♡</span><span class="star star-two">✦</span>
+      </div>
+      <h2>Oi, Carol! 💗</h2>
+      <p class="intro">Bem-vinda à sua terapia Taylor Swift.<br>Porque tem dia que a gente precisa de conselho…<br>e tem dia que só um clipe da Taylor resolve.</p>
+      <div class="prompt">Como você está se sentindo hoje, amiga?</div>
+      <p class="hint">Escolha seu humor e receba sua trilha sonora oficial.</p>
+    </section>
+
+    <section class="moods" aria-label="Escolha seu humor">
+      <button class="mood" data-mood="sad"><span>🥹</span><b>Tristinha</b><small>hoje bateu...</small></button>
+      <button class="mood" data-mood="love"><span>😍</span><b> Apaixonada</b><small>borboletas no estômago</small></button>
+      <button class="mood" data-mood="angry"><span>😡</span><b>Com ranço</b><small>não me testa hoje</small></button>
+      <button class="mood" data-mood="power"><span>💅</span><b>Plena e poderosa</b><small>olha quem chegou</small></button>
+      <button class="mood" data-mood="main"><span>✨</span><b>Protagonista</b><small>essa era é minha</small></button>
+      <button class="mood" data-mood="happy"><span>🥳</span><b>Feliz da vida</b><small>hoje ninguém me para</small></button>
+      <button class="mood" data-mood="miss"><span>😭</span><b>Com saudade</b><small>alguém do passado...</small></button>
+      <button class="mood" data-mood="tired"><span>🥱</span><b>Exausta</b><small>preciso de um feriado</small></button>
+    </section>
+
+    <div class="random-wrap">
+      <button class="random-button" id="randomBtn">🎲 Não sei nem o que estou sentindo</button>
+      <p>Para aqueles dias que nem a própria Carol consegue explicar.</p>
+    </div>
+
+    <section class="result hidden" id="result" aria-live="polite">
+      <div class="result-label">SUA ERA DE HOJE É...</div>
+      <div class="result-emoji" id="resultEmoji">💗</div>
+      <h2 id="resultTitle">Sua trilha sonora chegou!</h2>
+      <p class="quote" id="resultQuote"></p>
+      <div class="song-card">
+        <div class="album-mark">♫</div>
+        <div><small>SUA MÚSICA DO MOMENTO</small><h3 id="songTitle"></h3><p id="songAlbum"></p></div>
+      </div>
+      <a class="watch-button" id="watchLink" href="#" target="_blank" rel="noopener noreferrer">▶ Assistir ao clipe no YouTube</a>
+      <p class="tiny-note">A música abre no YouTube para você curtir o clipe oficial. 💕</p>
+      <button class="again" id="againBtn">Escolher outro humor</button>
+    </section>
+
+    <footer>
+      <div class="footer-title">Carol & Taylor ♡</div>
+      <p>Melhores amigas em todas as eras.</p>
+      <p class="third-wheel">Taylor e Carol: BFFs. Daniel: o terceiro elemento. 😂</p>
+      <p class="dedication">“Talvez eu não conheça todas as letras da Taylor, mas sei que você merece ter sua própria era. Fiz isso especialmente para você!”</p>
+      <span class="signature">Com carinho, Daniel 💗</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
